@@ -1,8 +1,13 @@
 {
   "mcpServers": {
     "abaqus-mcp-server": {
-      "command": "python",
-      "args": ["C:/Users/Cai/.abaqus-mcp/mcp_server.py"]
+      "command": "C:/Users/YourUsername/.abaqus-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/YourUsername/.abaqus-mcp/mcp_server.py"
+      ],
+      "env": {
+        "ABAQUS_MCP_HOME": "C:/Users/YourUsername/.abaqus-mcp"
+      }
     }
   }
 }

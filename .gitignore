@@ -1,9 +1,11 @@
 # Runtime files
 status.json
 status.json.tmp
+status.json.gui.tmp
 stop.flag
 mcp.log
 thread_error.log
+gui_error.txt
 
 # Command and result files
 commands/*.json
@@ -11,7 +13,9 @@ results/*.json
 scripts/*.py
 screenshots/*
 
-# Python cache
+# Python virtual environments & cache
+.venv/
+venv/
 __pycache__/
 *.pyc
 *.pyo
